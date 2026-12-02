@@ -1,0 +1,14 @@
+{
+  "name": "ghostenv",
+  "version": "0.1.0",
+  "description": "Find the environment variables your code reads but your .env.example forgets.",
+  "bin": { "ghostenv": "bin/ghostenv.js" },
+  "files": ["bin", "src", "action.yml"],
+  "scripts": {
+    "test": "node --test test/ghostenv.test.js",
+    "demo": "python3 scripts/make-demo-gif.py"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["env", "dotenv", "devtools", "cli", "ci", "lint"],
+  "license": "MIT"
+}
