@@ -1,4 +1,8 @@
-# ghostenv 👻
+
+ ghostenv 👻
+
+<img width="960" height="540" alt="demo-short" src="https://github.com/user-attachments/assets/ee585e86-c734-4789-bd99-d31753c90dbd" />
+
 
 Find the environment variables your code reads but your `.env.example` forgets.
 
